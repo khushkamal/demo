@@ -3,54 +3,69 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  
+
   <!-- DEMO SAFETY: Prevent search engine indexing -->
   <meta name="robots" content="noindex, nofollow" />
-  <title>Aravalli Retreat — Ranakpur &amp; Jawai, Rajasthan (Sample Demo)</title>
-  <meta name="description" content="A calm luxury wilderness lodge between Ranakpur and Jawai in Rajasthan. Sample demonstration." />
+  <title>TRANSLegal Solutions — Cross-Border Legal &amp; Documentary Advisory (Demo)</title>
+  <meta name="description" content="10 years practicing law in Brazil, assisting Brazilians in the USA with LLC & EIN, Tax Exit, Passports, Visas, Powers of Attorney, and Voter Registration. Demo website." />
 
   <!-- Preload Hero Image -->
-  <link rel="preload" as="image" href="/images/hero.jpg" />
+  <link rel="preload" as="image" href="/images/hero-legal.jpg" />
 
   <!-- Google Fonts: Cormorant Garamond & DM Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="/src/style.css" />
 </head>
 <body>
 
-  <!-- 0. MINIMAL EDITORIAL LOADER (Fades & lifts under 2s) -->
+  <!-- CINEMATIC FILM GRAIN & SCROLL PROGRESS -->
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- 0. CINEMATIC CURTAIN LOADER -->
   <div id="app-loader" class="editorial-loader" aria-hidden="true">
     <div class="loader-content">
-      <span class="loader-kicker">Rajasthan &middot; Sample Demo</span>
-      <h2 class="loader-title">Aravalli Retreat</h2>
+      <span class="loader-kicker">Brazil &middot; USA &middot; Demo</span>
+      <h2 class="loader-title">TRANSLegal Solutions</h2>
+      <div class="loader-line"><span class="loader-line-fill"></span></div>
     </div>
   </div>
 
-  <!-- NAVIGATION BAR (Transparent over hero, solid cream on scroll) -->
-  <header class="editorial-navbar" role="banner">
+  <!-- NAVIGATION BAR -->
+  <header class="site-navbar" role="banner">
     <div class="nav-container">
-      <a href="#hero" class="nav-brand" aria-label="Aravalli Retreat Home">
-        <span class="nav-brand-name">Aravalli Retreat</span>
-        <span class="nav-brand-sub">Ranakpur &middot; Jawai</span>
+      <a href="#hero" class="nav-brand" aria-label="TRANSLegal Solutions Home">
+        <span class="brand-monogram" aria-hidden="true">TL</span>
+        <span class="brand-text">
+          <span class="nav-brand-name">TRANSLegal Solutions</span>
+          <span class="nav-brand-sub" data-i18n="brand.sub">Brazil &harr; USA</span>
+        </span>
       </a>
 
       <nav class="nav-links-desktop" aria-label="Primary Navigation">
         <ul class="nav-list">
-          <li><a href="#stay" class="nav-link">Stay</a></li>
-          <li><a href="#dining" class="nav-link">Dining</a></li>
-          <li><a href="#experiences" class="nav-link">Experiences</a></li>
-          <li><a href="#gallery" class="nav-link">Gallery</a></li>
-          <li><a href="#location" class="nav-link">Location</a></li>
+          <li><a href="#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+          <li><a href="#about" class="nav-link" data-i18n="nav.about">About</a></li>
+          <li><a href="#process" class="nav-link" data-i18n="nav.process">Process</a></li>
+          <li><a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </nav>
 
       <div class="nav-actions">
-        <a href="#enquire" class="btn-editorial btn-terracotta nav-enquire-btn">Enquire</a>
-        
-        <!-- Mobile Menu Toggle -->
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+
+        <a href="#contact" class="btn-solid btn-brass nav-cta" data-i18n="nav.cta">Consult</a>
+
         <button id="mobile-menu-toggle" class="mobile-toggle-btn" aria-label="Toggle navigation menu" aria-expanded="false">
           <span class="toggle-bar"></span>
           <span class="toggle-bar"></span>
@@ -63,699 +78,647 @@
   <div id="mobile-menu-drawer" class="mobile-drawer" role="dialog" aria-hidden="true" aria-label="Mobile Navigation">
     <div class="mobile-drawer-inner">
       <div class="mobile-drawer-header">
-        <span class="nav-brand-name">Aravalli Retreat</span>
+        <span class="nav-brand-name">TRANSLegal Solutions</span>
         <button id="mobile-menu-close" class="mobile-close-btn" aria-label="Close menu">&times;</button>
       </div>
+      <div class="mobile-lang-row">
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+        <span class="lang-divider">/</span>
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">Español</button>
+      </div>
       <ul class="mobile-nav-list">
-        <li><a href="#stay" class="mobile-nav-link">Stay</a></li>
-        <li><a href="#dining" class="mobile-nav-link">Dining</a></li>
-        <li><a href="#experiences" class="mobile-nav-link">Experiences</a></li>
-        <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
-        <li><a href="#location" class="mobile-nav-link">Location</a></li>
+        <li><a href="#services" class="mobile-nav-link" data-i18n="nav.services">Services</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-i18n="nav.about">About</a></li>
+        <li><a href="#process" class="mobile-nav-link" data-i18n="nav.process">Process</a></li>
+        <li><a href="#faq" class="mobile-nav-link" data-i18n="nav.faq">FAQ</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">Contact</a></li>
         <li class="mobile-cta-li">
-          <a href="#enquire" class="btn-editorial btn-terracotta mobile-enquire-btn">Enquire</a>
+          <a href="#contact" class="btn-solid btn-brass mobile-cta-btn" data-i18n="nav.ctaFull">Request Guidance</a>
         </li>
       </ul>
       <div class="mobile-drawer-footer">
-        <p class="mobile-contact-line">Sample reservations &middot; +91 00000 00000</p>
+        <p class="mobile-contact-line">WhatsApp: +1 (973) 868-7792</p>
+        <p class="mobile-contact-line">@translegal_solutions &middot; Demo</p>
       </div>
     </div>
   </div>
   <div id="mobile-menu-backdrop" class="mobile-backdrop" aria-hidden="true"></div>
 
-  <!-- MAIN EDITORIAL CONTENT -->
+  <!-- MAIN CONTENT -->
   <main id="main-content">
 
-    <!-- 1. HERO SECTION -->
-    <section id="hero" class="hero-section" aria-label="Aravalli Retreat Overview">
+    <!-- 1. CINEMATIC HERO SECTION -->
+    <section id="hero" class="hero-section" aria-label="TRANSLegal Solutions Overview">
       <div class="hero-media-wrapper">
-        <img 
-          src="/images/hero.jpg" 
-          alt="Granite hills and wilderness landscape in Rajasthan at golden hour (Sample image)" 
+        <img
+          src="/images/hero-legal.jpg"
+          alt="Moody luxury executive legal office at golden hour"
           class="hero-photo"
-          width="2400"
-          height="1400"
+          width="1920"
+          height="1080"
         />
-        <!-- Subtle Three.js dust particles layer -->
-        <div id="hero-webgl-container" class="hero-webgl-layer" aria-hidden="true"></div>
-        <div class="hero-dark-overlay" aria-hidden="true"></div>
+        <canvas id="hero-particles" class="hero-particles" aria-hidden="true"></canvas>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-vignette" aria-hidden="true"></div>
       </div>
 
-      <div class="hero-text-container">
-        <span class="kicker kicker-light hero-kicker">Wilderness Lodge &middot; Southern Rajasthan</span>
-        <h1 class="hero-heading">Leopards on the granite hills. Temples in the forest. A quiet stay between them.</h1>
-        <p class="hero-subtext">A calm wilderness lodge set among ancient granite boulders and quiet forests (Sample demo).</p>
+      <div class="hero-content section-container">
+        <div class="hero-badge-row hero-anim">
+          <span class="hero-kicker" data-i18n="hero.kicker">10 Years Attorney in Brazil &middot; Assisting Brazilians in the USA</span>
+          <span class="demo-tag" data-i18n="hero.demoTag">Demo Experience</span>
+        </div>
+
+        <h1 class="hero-heading hero-anim" data-i18n="hero.title">
+          Cross-border legal clarity, <em>crafted</em> without borders.
+        </h1>
+
+        <p class="hero-subtext hero-anim" data-i18n="hero.subtitle">
+          LLC &amp; EIN formation, Brazilian Tax Exit, Passports, Visas, Powers of Attorney, and Voter Registration — guided with precision, discretion, and 100% online support.
+        </p>
+
+        <div class="hero-actions hero-anim">
+          <a href="#contact" class="btn-solid btn-brass" data-i18n="hero.primaryCta">Request Guidance</a>
+          <a href="https://wa.me/+19738687792" target="_blank" rel="noopener noreferrer" class="btn-outline btn-outline-light">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            <span data-i18n="hero.secondaryCta">Chat on WhatsApp</span>
+          </a>
+        </div>
+
+        <div class="hero-metrics hero-anim">
+          <div class="metric-item">
+            <span class="metric-value">10+</span>
+            <span class="metric-label" data-i18n="hero.metric1">Years practicing law in Brazil</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-value">100%</span>
+            <span class="metric-label" data-i18n="hero.metric2">Remote support across the USA</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-value">EN / ES</span>
+            <span class="metric-label" data-i18n="hero.metric3">Bilingual legal experience</span>
+          </div>
+        </div>
       </div>
 
-      <a href="#intro" class="hero-scroll-hint" aria-label="Scroll to introduction">
-        <span class="scroll-text">Explore</span>
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-          <path d="M12 5v14M19 12l-7 7-7-7"/>
-        </svg>
+      <a href="#services" class="hero-scroll-hint" aria-label="Scroll to services">
+        <span class="scroll-line" aria-hidden="true"></span>
+        <span data-i18n="hero.scroll">Scroll to explore</span>
       </a>
     </section>
 
-    <!-- 2. INTRODUCTION SECTION -->
-    <section id="intro" class="editorial-section bg-cream" aria-label="Introduction">
+    <!-- 2. SERVICES SECTION (Deep Cinematic Slate) -->
+    <section id="services" class="editorial-section bg-obsidian text-light" aria-label="Practice Areas">
       <div class="section-container">
-        <div class="intro-grid">
-          <div class="intro-text-col">
-            <span class="kicker">The Setting</span>
-            <h2 class="section-heading">Between granite boulders and forest valleys.</h2>
-            <div class="intro-body-paragraphs">
-              <p>
-                Aravalli Retreat rests in a quiet valley corridor between the forested hills of Ranakpur and the granite outcrops of Jawai. Days follow the movement of the sun, from morning drives tracking wild leopards to sunset chai served atop the warm stone ridges.
-              </p>
-              <p>
-                Built using local yellow sandstone and native granite, the lodge blends directly into the landscape. Open courtyards, shaded neem verandas, and stone walkways offer an undisturbed stay in rural Rajasthan.
-              </p>
-            </div>
-            <div class="intro-stats-line">
-              <div class="stat-item">
-                <span class="stat-value">16</span>
-                <span class="stat-label">Suites (Sample)</span>
-              </div>
-              <div class="stat-divider"></div>
-              <div class="stat-item">
-                <span class="stat-value">25m</span>
-                <span class="stat-label">Stepwell Pool</span>
-              </div>
-              <div class="stat-divider"></div>
-              <div class="stat-item">
-                <span class="stat-value">4x4</span>
-                <span class="stat-label">Guided Drives</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="intro-image-col">
-            <figure class="editorial-figure">
-              <img 
-                src="/images/intro.jpg" 
-                alt="Morning sun over stone courtyard terrace (Sample image)" 
-                class="editorial-img"
-                loading="lazy"
-                width="1600"
-                height="1066"
-              />
-              <figcaption class="caption-text">Morning light over the courtyard terrace. Sample image.</figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. STAY / SUITES SECTION -->
-    <section id="stay" class="editorial-section bg-sand" aria-label="Accommodations">
-      <div class="section-container">
-        
         <div class="section-header">
-          <span class="kicker">Accommodations</span>
-          <h2 class="section-heading">Sandstone and granite suites.</h2>
-          <p class="section-lead">Private quarters built with regional stone, wooden shuttered balconies, and views across the ridge (Sample: 16 suites).</p>
-        </div>
-
-        <div class="suites-list">
-          
-          <!-- Suite 1 -->
-          <article class="suite-row">
-            <div class="suite-media-col">
-              <figure class="editorial-figure">
-                <img 
-                  src="/images/suite-forest.jpg" 
-                  alt="Aravalli Forest Suite bedroom with linen bedding and balcony view (Sample image)" 
-                  class="editorial-img suite-img"
-                  loading="lazy"
-                  width="1600"
-                  height="1066"
-                />
-                <figcaption class="caption-text">Aravalli Forest Suite. Sample image.</figcaption>
-              </figure>
-            </div>
-            <div class="suite-text-col">
-              <span class="suite-index">Suite 01 &middot; Forest Wing</span>
-              <h3 class="suite-title">Aravalli Forest Suite</h3>
-              <p class="suite-desc">
-                Wide glass doors open onto a private stone terrace facing the forest canopy. Features a deep copper bath, natural linen, and a four-poster bed.
-              </p>
-              <div class="suite-tags">
-                <span class="suite-tag">Forest Terrace</span>
-                <span class="suite-tag">Plunge Pool</span>
-                <span class="suite-tag">King Bed</span>
-              </div>
-              <div class="suite-pricing-bar">
-                <div class="price-box">
-                  <span class="price-val">From &#8377;38,000</span>
-                  <span class="price-qualifier">per night (sample) &middot; excludes taxes</span>
-                </div>
-                <a href="#enquire" class="btn-editorial suite-enquire-btn" data-suite="Aravalli Forest Suite">Enquire for this suite</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Suite 2 (Reversed layout) -->
-          <article class="suite-row reversed">
-            <div class="suite-media-col">
-              <figure class="editorial-figure">
-                <img 
-                  src="/images/suite-granite.jpg" 
-                  alt="Jawai Granite Pavilion observation deck and bedroom (Sample image)" 
-                  class="editorial-img suite-img"
-                  loading="lazy"
-                  width="1600"
-                  height="1066"
-                />
-                <figcaption class="caption-text">Jawai Granite Pavilion. Sample image.</figcaption>
-              </figure>
-            </div>
-            <div class="suite-text-col">
-              <span class="suite-index">Suite 02 &middot; Granite Ridge</span>
-              <h3 class="suite-title">Jawai Granite Pavilion</h3>
-              <p class="suite-desc">
-                Built alongside ancient granite formations. Includes an open observation deck with a telescope for stargazing, an outdoor stone shower, and reading chairs.
-              </p>
-              <div class="suite-tags">
-                <span class="suite-tag">Stargazing Deck</span>
-                <span class="suite-tag">Outdoor Shower</span>
-                <span class="suite-tag">Telescope</span>
-              </div>
-              <div class="suite-pricing-bar">
-                <div class="price-box">
-                  <span class="price-val">From &#8377;46,000</span>
-                  <span class="price-qualifier">per night (sample) &middot; excludes taxes</span>
-                </div>
-                <a href="#enquire" class="btn-editorial suite-enquire-btn" data-suite="Jawai Granite Pavilion">Enquire for this suite</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Suite 3 -->
-          <article class="suite-row">
-            <div class="suite-media-col">
-              <figure class="editorial-figure">
-                <img 
-                  src="/images/suite-courtyard.jpg" 
-                  alt="Rabari Courtyard Villa stone courtyard and pool (Sample image)" 
-                  class="editorial-img suite-img"
-                  loading="lazy"
-                  width="1600"
-                  height="1066"
-                />
-                <figcaption class="caption-text">Rabari Courtyard Villa. Sample image.</figcaption>
-              </figure>
-            </div>
-            <div class="suite-text-col">
-              <span class="suite-index">Suite 03 &middot; Private Courtyard</span>
-              <h3 class="suite-title">Rabari Courtyard Villa</h3>
-              <p class="suite-desc">
-                A private stone villa with an enclosed walled courtyard, heated plunge pool, regional hand-woven textiles, and an open hearth for winter evenings.
-              </p>
-              <div class="suite-tags">
-                <span class="suite-tag">Walled Courtyard</span>
-                <span class="suite-tag">Heated Pool</span>
-                <span class="suite-tag">Fire Pit</span>
-              </div>
-              <div class="suite-pricing-bar">
-                <div class="price-box">
-                  <span class="price-val">From &#8377;54,000</span>
-                  <span class="price-qualifier">per night (sample) &middot; excludes taxes</span>
-                </div>
-                <a href="#enquire" class="btn-editorial suite-enquire-btn" data-suite="Rabari Courtyard Villa">Enquire for this suite</a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- 4. DINING SECTION (Full-bleed Dark Espresso Section) -->
-    <section id="dining" class="editorial-section bg-espresso text-light" aria-label="Dining and Kitchen">
-      <div class="section-container">
-        
-        <div class="section-header">
-          <span class="kicker kicker-light">Kitchen &amp; Hearth</span>
-          <h2 class="section-heading text-light">Wood-fire cooking and stepwell dinners.</h2>
-          <p class="section-lead text-light-muted">
-            Dishes rooted in regional Mewari recipes, cooked over slow wood embers with seasonal produce from local growers.
+          <span class="kicker kicker-light" data-i18n="services.kicker">Practice Areas</span>
+          <h2 class="section-heading text-light reveal-text" data-i18n="services.heading">Tailored legal &amp; documentary solutions.</h2>
+          <p class="section-lead text-light-muted" data-i18n="services.lead">
+            Practical, discreet guidance to keep your tax, business, and consular matters aligned between Brazil and the United States.
           </p>
         </div>
 
-        <div class="dining-visual-grid">
-          <div class="dining-card">
-            <figure class="editorial-figure">
-              <img 
-                src="/images/dining-1.jpg" 
-                alt="Dinner setup beside candlelit stone stepwell (Sample image)" 
-                class="editorial-img"
+        <div class="services-grid">
+
+          <!-- Service 1 -->
+          <article class="service-card spotlight-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <rect x="4" y="3" width="16" height="18" rx="1"/>
+                  <path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M10 21v-3h4v3"/>
+                </svg>
+              </div>
+              <span class="service-index">01</span>
+            </div>
+            <h3 class="service-title" data-i18n="s1.title">LLC &amp; EIN</h3>
+            <p class="service-desc" data-i18n="s1.desc">
+              Formation and registration of your U.S. business entity with EIN issuance and clear guidance for your first operational steps.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag" data-i18n="s1.t1">LLC Formation</span>
+              <span class="service-tag" data-i18n="s1.t2">EIN Filing</span>
+            </div>
+            <a href="#contact" class="service-link" data-service="LLC & EIN">
+              <span data-i18n="services.btn">Request this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card spotlight-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <path d="M3 3v18h18"/>
+                  <path d="M7 10l4 4 3-3 5 6"/>
+                  <path d="M16 17h3v-3"/>
+                </svg>
+              </div>
+              <span class="service-index">02</span>
+            </div>
+            <h3 class="service-title" data-i18n="s2.title">Tax Exit (Saída Fiscal)</h3>
+            <p class="service-desc" data-i18n="s2.desc">
+              Official exit notice and final tax filing with Brazil’s Receita Federal to help prevent double taxation and protect your CPF status.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag" data-i18n="s2.t1">Final Exit Return</span>
+              <span class="service-tag" data-i18n="s2.t2">CPF Compliance</span>
+            </div>
+            <a href="#contact" class="service-link" data-service="Tax Exit (Saída Fiscal)">
+              <span data-i18n="services.btn">Request this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card spotlight-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <rect x="4" y="3" width="16" height="18" rx="2"/>
+                  <circle cx="12" cy="11" r="3.5"/>
+                  <path d="M8.5 11h7M12 7.5a5 5 0 0 0 0 7M12 7.5a5 5 0 0 1 0 7M8 17h8"/>
+                </svg>
+              </div>
+              <span class="service-index">03</span>
+            </div>
+            <h3 class="service-title" data-i18n="s3.title">Passports, Visas &amp; Renewal</h3>
+            <p class="service-desc" data-i18n="s3.desc">
+              Full assistance preparing forms, scheduling consular appointments, and reviewing documents for passports, visas, and renewals.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag" data-i18n="s3.t1">BR Passport</span>
+              <span class="service-tag" data-i18n="s3.t2">Visas &amp; Renewal</span>
+            </div>
+            <a href="#contact" class="service-link" data-service="Passports, Visas & Renewal">
+              <span data-i18n="services.btn">Request this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card spotlight-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <path d="M12 20h9"/>
+                  <path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/>
+                </svg>
+              </div>
+              <span class="service-index">04</span>
+            </div>
+            <h3 class="service-title" data-i18n="s4.title">Powers of Attorney</h3>
+            <p class="service-desc" data-i18n="s4.desc">
+              Carefully drafted public and private powers of attorney (Procurações) for real estate, banking, estates, and representation in Brazil.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag" data-i18n="s4.t1">Consular</span>
+              <span class="service-tag" data-i18n="s4.t2">Hague Apostille</span>
+            </div>
+            <a href="#contact" class="service-link" data-service="Powers of Attorney">
+              <span data-i18n="services.btn">Request this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="service-card spotlight-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <path d="M14 2v6h6M9 15l2 2 4-4"/>
+                </svg>
+              </div>
+              <span class="service-index">05</span>
+            </div>
+            <h3 class="service-title" data-i18n="s5.title">Voter Registration</h3>
+            <p class="service-desc" data-i18n="s5.desc">
+              Resolution of electoral obligations, absence justifications, clearance certificates, and transfer of your Título de Eleitor abroad.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag" data-i18n="s5.t1">TSE Compliance</span>
+              <span class="service-tag" data-i18n="s5.t2">US Transfer</span>
+            </div>
+            <a href="#contact" class="service-link" data-service="Voter Registration">
+              <span data-i18n="services.btn">Request this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="service-card service-card-accent spotlight-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <path d="M12 3v18M5 8h14M6 8l-2 6h4l-2-6zM18 8l-2 6h4l-2-6zM8 21h8"/>
+                </svg>
+              </div>
+              <span class="service-index">06</span>
+            </div>
+            <h3 class="service-title" data-i18n="s6.title">Brazil–USA Advisory</h3>
+            <p class="service-desc" data-i18n="s6.desc">
+              Not sure where to begin? Book a diagnostic session to map your documentary, tax, and asset priorities with total clarity.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag" data-i18n="s6.t1">Online Session</span>
+              <span class="service-tag" data-i18n="s6.t2">Action Plan</span>
+            </div>
+            <a href="#contact" class="service-link" data-service="Brazil–USA Advisory">
+              <span data-i18n="services.btn">Request this service</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CINEMATIC INTERLUDE BAND -->
+    <section class="cinematic-interlude" aria-label="Brand statement">
+      <div class="interlude-media">
+        <img
+          src="/images/consultation-room.jpg"
+          alt="Boutique legal consultation room"
+          class="interlude-img parallax-img"
+          loading="lazy"
+          width="1600"
+          height="900"
+        />
+        <div class="interlude-overlay" aria-hidden="true"></div>
+      </div>
+      <div class="section-container interlude-content">
+        <span class="kicker kicker-light" data-i18n="interlude.kicker">Philosophy</span>
+        <blockquote class="interlude-quote" data-i18n="interlude.quote">
+          “Precision in every clause. Calm in every crossing.”
+        </blockquote>
+        <p class="interlude-caption" data-i18n="interlude.caption">TRANSLegal Solutions &middot; Sample Demo</p>
+      </div>
+    </section>
+
+    <!-- 4. ABOUT SECTION (Editorial Light Contrast) -->
+    <section id="about" class="editorial-section bg-ivory" aria-label="About TRANSLegal Solutions">
+      <div class="section-container">
+        <div class="about-grid">
+          <div class="about-media-col">
+            <figure class="editorial-figure parallax-frame">
+              <img
+                src="/images/about-desk.jpg"
+                alt="Minimalist executive legal desk with fountain pen, documents, and brass scales"
+                class="editorial-img parallax-img-subtle"
                 loading="lazy"
-                width="1600"
-                height="1066"
+                width="1200"
+                height="900"
               />
-              <figcaption class="caption-text text-light-muted">Stepwell dining illuminated by oil lamps. Sample image.</figcaption>
+              <figcaption class="caption-text" data-i18n="about.caption">
+                Technical rigor and personal attention. Illustrative demo image.
+              </figcaption>
             </figure>
-            <div class="dining-info">
-              <h3 class="dining-title text-light">Baori Stepwell Dining</h3>
-              <p class="dining-desc text-light-muted">
-                Dinner is served along the stone steps of the stepwell under lantern light. Slow-cooked lentils, wood-fired flatbreads, and regional winter specialties.
-              </p>
+          </div>
+
+          <div class="about-text-col">
+            <span class="kicker" data-i18n="about.kicker">About the Attorney</span>
+            <h2 class="section-heading reveal-text" data-i18n="about.heading">
+              10 years of legal practice in Brazil, dedicated to Brazilians building life in the USA.
+            </h2>
+            <p class="about-body" data-i18n="about.p1">
+              Living in the United States should never mean navigating Brazilian bureaucracy alone. TRANSLegal Solutions transforms complex procedures into calm, transparent, and well-structured steps.
+            </p>
+            <p class="about-body" data-i18n="about.p2">
+              Backed by a decade of legal practice in Brazil and focused on clients residing across the U.S., every file is managed directly — from LLC &amp; EIN setup to powers of attorney, tax exit, and consular renewals.
+            </p>
+
+            <ul class="about-highlights">
+              <li>
+                <span class="check-mark" aria-hidden="true">&#10003;</span>
+                <span data-i18n="about.h1">A decade of hands-on legal practice in Brazil</span>
+              </li>
+              <li>
+                <span class="check-mark" aria-hidden="true">&#10003;</span>
+                <span data-i18n="about.h2">Direct, plain-language guidance without unnecessary jargon</span>
+              </li>
+              <li>
+                <span class="check-mark" aria-hidden="true">&#10003;</span>
+                <span data-i18n="about.h3">100% remote support across all 50 U.S. states</span>
+              </li>
+            </ul>
+
+            <div class="about-social-strip">
+              <div class="social-stat">
+                <span class="social-stat-val">@translegal_solutions</span>
+                <span class="social-stat-lbl" data-i18n="about.igLabel">Official Instagram &middot; 1.5K+ followers</span>
+              </div>
+              <a href="https://www.instagram.com/translegal_solutions/" target="_blank" rel="noopener noreferrer" class="btn-outline btn-outline-dark" data-i18n="about.igBtn">
+                View Instagram
+              </a>
             </div>
           </div>
-
-          <div class="dining-card">
-            <figure class="editorial-figure">
-              <img 
-                src="/images/dining-2.jpg" 
-                alt="Morning breakfast on the east terrace with pastries and fruit (Sample image)" 
-                class="editorial-img"
-                loading="lazy"
-                width="1600"
-                height="1066"
-              />
-              <figcaption class="caption-text text-light-muted">Breakfast terrace with morning light. Sample image.</figcaption>
-            </figure>
-            <div class="dining-info">
-              <h3 class="dining-title text-light">Terrace Mornings</h3>
-              <p class="dining-desc text-light-muted">
-                Freshly pressed pomegranate juice, warm millet bread, farm eggs, and mountain honey served on the east-facing stone terrace following dawn drives.
-              </p>
-            </div>
-          </div>
         </div>
-
       </div>
     </section>
 
-    <!-- 5. EXPERIENCES SECTION -->
-    <section id="experiences" class="editorial-section bg-cream" aria-label="Field Journeys">
+    <!-- 5. HOW IT WORKS (Deep Midnight Navy) -->
+    <section id="process" class="editorial-section bg-navy text-light" aria-label="How It Works">
       <div class="section-container">
-        
         <div class="section-header">
-          <span class="kicker">Field Journeys</span>
-          <h2 class="section-heading">Guided outings into the wild.</h2>
-          <p class="section-lead">Accompanied by resident naturalists and guides from neighboring villages.</p>
-        </div>
-
-        <div class="wildlife-disclaimer-box">
-          <p class="disclaimer-text"><strong>Wildlife notice:</strong> Sightings are not guaranteed. Drives follow natural wildlife movements and ethical tracking protocols.</p>
-        </div>
-
-        <div class="experiences-grid">
-          
-          <article class="exp-item">
-            <figure class="editorial-figure">
-              <img 
-                src="/images/exp-safari.jpg" 
-                alt="4x4 tracker searching across granite hills (Sample image)" 
-                class="editorial-img"
-                loading="lazy"
-                width="1000"
-                height="667"
-              />
-              <figcaption class="caption-text">Tracking drive at dawn. Sample image.</figcaption>
-            </figure>
-            <h3 class="exp-title">Jawai Leopard Safaris</h3>
-            <p class="exp-desc">
-              Early morning drives across granite hills where leopards move across the open rock. Trackers use ancestral route knowledge to navigate the terrain.
-            </p>
-          </article>
-
-          <article class="exp-item">
-            <figure class="editorial-figure">
-              <img 
-                src="/images/exp-temple.jpg" 
-                alt="Carved stone columns at Ranakpur temple complex (Sample image)" 
-                class="editorial-img"
-                loading="lazy"
-                width="1000"
-                height="667"
-              />
-              <figcaption class="caption-text">Carved marble columns at Ranakpur. Sample image.</figcaption>
-            </figure>
-            <h3 class="exp-title">Ranakpur Temple Walk</h3>
-            <p class="exp-desc">
-              Morning walk through the quiet 15th-century forest temple, exploring its 1,444 sculpted marble pillars before public hours.
-            </p>
-          </article>
-
-          <article class="exp-item">
-            <figure class="editorial-figure">
-              <img 
-                src="/images/exp-village.jpg" 
-                alt="Rabari elder walking on pasture route (Sample image)" 
-                class="editorial-img"
-                loading="lazy"
-                width="1000"
-                height="667"
-              />
-              <figcaption class="caption-text">Rabari elder on grazing path. Sample image.</figcaption>
-            </figure>
-            <h3 class="exp-title">Rabari Pastoral Walk</h3>
-            <p class="exp-desc">
-              Walk with Rabari herders along pastoral routes and observe their generational living beside the granite hills and wildlife corridors.
-            </p>
-          </article>
-
-          <article class="exp-item">
-            <figure class="editorial-figure">
-              <img 
-                src="/images/exp-lake.jpg" 
-                alt="Wetlands and birds at Jawai Dam (Sample image)" 
-                class="editorial-img"
-                loading="lazy"
-                width="1000"
-                height="667"
-              />
-              <figcaption class="caption-text">Wetlands and granite horizon. Sample image.</figcaption>
-            </figure>
-            <h3 class="exp-title">Jawai Dam Wetlands</h3>
-            <p class="exp-desc">
-              Afternoon birdwatching by the lake shores, where migratory flamingos, cranes, and marsh crocodiles gather during winter months.
-            </p>
-          </article>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- 6. GALLERY SECTION -->
-    <section id="gallery" class="editorial-section bg-sand" aria-label="Visual Gallery">
-      <div class="section-container">
-        
-        <div class="section-header">
-          <span class="kicker">Atmosphere</span>
-          <h2 class="section-heading">Moments across the retreat.</h2>
-          <p class="section-lead">Quiet hours, granite landscapes, and evening fires.</p>
-        </div>
-
-        <div class="gallery-mosaic-grid">
-          <figure class="gallery-tile tile-wide">
-            <img 
-              src="/images/gallery-1.jpg" 
-              alt="Stone swimming pool with sunbeds (Sample image)" 
-              class="editorial-img"
-              loading="lazy"
-              width="1200"
-              height="800"
-            />
-            <figcaption class="caption-text">Stone pool terrace. Sample image.</figcaption>
-          </figure>
-
-          <figure class="gallery-tile">
-            <img 
-              src="/images/gallery-2.jpg" 
-              alt="Bedroom interior with natural linens (Sample image)" 
-              class="editorial-img"
-              loading="lazy"
-              width="1200"
-              height="800"
-            />
-            <figcaption class="caption-text">Suite living space. Sample image.</figcaption>
-          </figure>
-
-          <figure class="gallery-tile">
-            <img 
-              src="/images/gallery-3.jpg" 
-              alt="Sandstone courtyard walkways (Sample image)" 
-              class="editorial-img"
-              loading="lazy"
-              width="1200"
-              height="800"
-            />
-            <figcaption class="caption-text">Sandstone walkways. Sample image.</figcaption>
-          </figure>
-
-          <figure class="gallery-tile">
-            <img 
-              src="/images/gallery-4.jpg" 
-              alt="Granite ridges at sunset (Sample image)" 
-              class="editorial-img"
-              loading="lazy"
-              width="1200"
-              height="800"
-            />
-            <figcaption class="caption-text">Granite ridges at sunset. Sample image.</figcaption>
-          </figure>
-
-          <figure class="gallery-tile">
-            <img 
-              src="/images/gallery-5.jpg" 
-              alt="Evening fire pit under starlight (Sample image)" 
-              class="editorial-img"
-              loading="lazy"
-              width="1200"
-              height="800"
-            />
-            <figcaption class="caption-text">Evening fire pit under starlight. Sample image.</figcaption>
-          </figure>
-
-          <figure class="gallery-tile tile-wide">
-            <img 
-              src="/images/gallery-6.jpg" 
-              alt="Distant Aravalli mountain horizon (Sample image)" 
-              class="editorial-img"
-              loading="lazy"
-              width="1200"
-              height="800"
-            />
-            <figcaption class="caption-text">Distant Aravalli ranges. Sample image.</figcaption>
-          </figure>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- 7. LOCATION SECTION -->
-    <section id="location" class="editorial-section bg-cream" aria-label="Location and Travel">
-      <div class="section-container">
-        
-        <div class="section-header">
-          <span class="kicker">Arrival &amp; Setting</span>
-          <h2 class="section-heading">In the Pali district between Ranakpur and Jawai.</h2>
-          <p class="section-lead">Situated in a secluded valley corridor off the state highway (Sample distances).</p>
-        </div>
-
-        <div class="location-grid">
-          
-          <div class="location-text-col">
-            <h3 class="location-subhead">Travel Distances (Sample)</h3>
-            <p class="location-note">
-              Private car transfers can be scheduled in advance from Udaipur airport or Falna railway station.
-            </p>
-
-            <table class="distances-table">
-              <thead>
-                <tr>
-                  <th scope="col">Destination</th>
-                  <th scope="col">Distance</th>
-                  <th scope="col">Travel Time</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Ranakpur Temples</td>
-                  <td>~18 km</td>
-                  <td>25 mins (Sample)</td>
-                </tr>
-                <tr>
-                  <td>Jawai Leopard Hills</td>
-                  <td>~24 km</td>
-                  <td>35 mins (Sample)</td>
-                </tr>
-                <tr>
-                  <td>Falna Railway Station</td>
-                  <td>~28 km</td>
-                  <td>40 mins (Sample)</td>
-                </tr>
-                <tr>
-                  <td>Udaipur Airport (UDR)</td>
-                  <td>~110 km</td>
-                  <td>2.5 hrs (Sample)</td>
-                </tr>
-                <tr>
-                  <td>Jodhpur Airport (JDH)</td>
-                  <td>~145 km</td>
-                  <td>3.0 hrs (Sample)</td>
-                </tr>
-              </tbody>
-            </table>
-
-            <div class="arrival-policy-box">
-              <p><strong>Transfer note (sample):</strong> Airport pickups must be requested at least 48 hours before check-in.</p>
-            </div>
-          </div>
-
-          <div class="location-media-col">
-            <figure class="editorial-figure">
-              <img 
-                src="/images/location.jpg" 
-                alt="Granite boulder landscape of southern Rajasthan (Sample image)" 
-                class="editorial-img"
-                loading="lazy"
-                width="1600"
-                height="1000"
-              />
-              <figcaption class="caption-text">Granite boulder landscape of southern Rajasthan. Sample image.</figcaption>
-            </figure>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- 8. ENQUIRE & FOOTER SECTION (Full-bleed Dark Espresso) -->
-    <section id="enquire" class="editorial-section bg-espresso text-light" aria-label="Reservation Enquiry">
-      <div class="section-container max-w-narrow">
-        
-        <div class="section-header centered">
-          <span class="kicker kicker-light">Reservations</span>
-          <h2 class="section-heading text-light">Plan your stay.</h2>
-          <p class="section-lead text-light-muted">
-            Submit an enquiry for room availability and season rates.
+          <span class="kicker kicker-light" data-i18n="process.kicker">Methodology</span>
+          <h2 class="section-heading text-light reveal-text" data-i18n="process.heading">A seamless 4-chapter process.</h2>
+          <p class="section-lead text-light-muted" data-i18n="process.lead">
+            Full visibility on checklists, timelines, and filings from your very first message.
           </p>
-          <div class="demo-notice-pill">Demo: no data is stored. Fictional sample website.</div>
         </div>
 
-        <div class="enquiry-form-card">
-          
-          <form id="enquiry-form" class="enquiry-form" novalidate>
-            <div class="form-row-2">
-              <div class="form-field">
-                <label for="enquiry-name" class="form-label">Full Name</label>
-                <input type="text" id="enquiry-name" class="form-input" placeholder="Your name" required />
-                <span class="field-error-msg" id="name-error">Please enter your name.</span>
-              </div>
-
-              <div class="form-field">
-                <label for="enquiry-email" class="form-label">Email Address</label>
-                <input type="email" id="enquiry-email" class="form-input" placeholder="name@example.com" required />
-                <span class="field-error-msg" id="email-error">Please enter a valid email address.</span>
-              </div>
-            </div>
-
-            <div class="form-row-3">
-              <div class="form-field">
-                <label for="enquiry-checkin" class="form-label">Check-in Date</label>
-                <input type="date" id="enquiry-checkin" class="form-input" required />
-              </div>
-
-              <div class="form-field">
-                <label for="enquiry-checkout" class="form-label">Check-out Date</label>
-                <input type="date" id="enquiry-checkout" class="form-input" required />
-              </div>
-
-              <div class="form-field">
-                <label for="enquiry-guests" class="form-label">Guests</label>
-                <select id="enquiry-guests" class="form-select">
-                  <option value="1">1 Guest</option>
-                  <option value="2" selected>2 Guests</option>
-                  <option value="3">3 Guests</option>
-                  <option value="4+">4+ Guests</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-row-1">
-              <div class="form-field">
-                <label for="enquiry-suite" class="form-label">Suite Preference</label>
-                <select id="enquiry-suite" class="form-select">
-                  <option value="Aravalli Forest Suite">Aravalli Forest Suite</option>
-                  <option value="Jawai Granite Pavilion">Jawai Granite Pavilion</option>
-                  <option value="Rabari Courtyard Villa">Rabari Courtyard Villa</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-row-1">
-              <div class="form-field">
-                <label for="enquiry-message" class="form-label">Notes or Dietary Preferences (Optional)</label>
-                <textarea id="enquiry-message" class="form-textarea" rows="3" placeholder="Tell us about special requests or travel timings..."></textarea>
-              </div>
-            </div>
-
-            <div class="form-dates-error" id="dates-error">Check-out date must be after check-in date.</div>
-
-            <div class="form-submit-row">
-              <button type="submit" class="btn-editorial btn-terracotta submit-btn">
-                Send Enquiry (Demo)
-              </button>
-            </div>
-          </form>
-
-          <!-- Success State -->
-          <div id="enquiry-success" class="enquiry-success-box" style="display: none;">
-            <div class="success-icon">&#10003;</div>
-            <h3 class="success-title text-light">Enquiry Received (Sample Demo)</h3>
-            <p class="success-text text-light-muted">
-              Thank you for testing the demo. No personal data has been stored or transmitted.
+        <div class="process-grid">
+          <div class="process-step spotlight-card">
+            <span class="step-num">01</span>
+            <h3 class="step-title text-light" data-i18n="p1.title">Initial Contact</h3>
+            <p class="step-desc text-light-muted" data-i18n="p1.desc">
+              Share your goal via WhatsApp or the demo enquiry form below.
             </p>
-            <div class="success-summary-box">
-              <div class="summary-line">
-                <span class="summary-key">Sample Reference:</span>
-                <span class="summary-val" id="summary-ref">#ARV-SAMPLE-2026</span>
-              </div>
-              <div class="summary-line">
-                <span class="summary-key">Suite:</span>
-                <span class="summary-val" id="summary-suite">Aravalli Forest Suite</span>
-              </div>
-              <div class="summary-line">
-                <span class="summary-key">Stay Dates:</span>
-                <span class="summary-val" id="summary-dates">Oct 12 to Oct 15</span>
-              </div>
-            </div>
-            <button id="reset-enquiry-btn" class="btn-editorial reset-btn">Submit Another Enquiry</button>
+          </div>
+          <div class="process-step spotlight-card">
+            <span class="step-num">02</span>
+            <h3 class="step-title text-light" data-i18n="p2.title">Review &amp; Checklist</h3>
+            <p class="step-desc text-light-muted" data-i18n="p2.desc">
+              We assess your situation and provide a tailored document checklist.
+            </p>
+          </div>
+          <div class="process-step spotlight-card">
+            <span class="step-num">03</span>
+            <h3 class="step-title text-light" data-i18n="p3.title">Drafting &amp; Filing</h3>
+            <p class="step-desc text-light-muted" data-i18n="p3.desc">
+              Meticulous preparation of documents, forms, and agency follow-ups.
+            </p>
+          </div>
+          <div class="process-step spotlight-card">
+            <span class="step-num">04</span>
+            <h3 class="step-title text-light" data-i18n="p4.title">Secure Delivery</h3>
+            <p class="step-desc text-light-muted" data-i18n="p4.desc">
+              Organized delivery of all receipts, protocols, and ongoing guidance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ SECTION -->
+    <section id="faq" class="editorial-section bg-sand" aria-label="Frequently Asked Questions">
+      <div class="section-container">
+        <div class="faq-layout">
+          <div class="faq-intro-col">
+            <span class="kicker" data-i18n="faq.kicker">Frequently Asked Questions</span>
+            <h2 class="section-heading reveal-text" data-i18n="faq.heading">Clear answers before we begin.</h2>
+            <p class="faq-lead" data-i18n="faq.lead">
+              The most common questions from Brazilians living in the United States about cross-border documents and tax compliance.
+            </p>
           </div>
 
-        </div>
+          <div class="faq-list-col">
+            <div class="faq-accordion" role="region" aria-label="FAQ">
 
+              <div class="faq-item active">
+                <button type="button" class="faq-question" aria-expanded="true">
+                  <span data-i18n="f1.q">Do I need to travel to Brazil to sign a power of attorney?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p data-i18n="f1.a">
+                    In most cases, no. Powers of attorney can be executed through the Brazilian Consulate or with U.S. notarization and a Hague Apostille, and many electoral or tax matters are completed remotely.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-question" aria-expanded="false">
+                  <span data-i18n="f2.q">What is a Brazilian Tax Exit (Saída Fiscal)?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p data-i18n="f2.a">
+                    The Exit Notice and Final Tax Return formally inform Brazil’s Receita Federal that you moved abroad. This helps prevent double taxation on U.S. income and keeps your CPF compliant.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-question" aria-expanded="false">
+                  <span data-i18n="f3.q">Can you help beginners open an LLC and get an EIN?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p data-i18n="f3.a">
+                    Yes. We guide you through basic entity setup, state LLC registration, and obtaining the EIN from the IRS with transparent step-by-step clarity.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-question" aria-expanded="false">
+                  <span data-i18n="f4.q">Do you work remotely across every U.S. state?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p data-i18n="f4.a">
+                    Yes. Consultations are held 100% online via WhatsApp and video call for clients living anywhere in the United States, with support in English and Spanish.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-question" aria-expanded="false">
+                  <span data-i18n="f5.q">Does this demo website store or transmit my data?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p data-i18n="f5.a">
+                    No. This is strictly a demonstration interface. The form simulates submission locally in your browser — no personal data is stored or sent.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT & DEMO ENQUIRY SECTION -->
+    <section id="contact" class="editorial-section bg-obsidian text-light" aria-label="Contact and Request">
+      <div class="section-container">
+        <div class="contact-grid">
+          <div class="contact-info-col">
+            <span class="kicker kicker-light" data-i18n="contact.kicker">Private Desk</span>
+            <h2 class="section-heading text-light reveal-text" data-i18n="contact.heading">Begin your cross-border consultation.</h2>
+            <p class="contact-lead text-light-muted" data-i18n="contact.lead">
+              Submit the demo enquiry form or connect directly via the official WhatsApp line.
+            </p>
+
+            <div class="demo-notice-pill" data-i18n="contact.demoPill">
+              DEMO ONLY: no data is stored or transmitted.
+            </div>
+
+            <div class="contact-channels">
+              <a href="https://wa.me/+19738687792" target="_blank" rel="noopener noreferrer" class="channel-card">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                </span>
+                <span class="channel-meta">
+                  <span class="channel-label">WhatsApp</span>
+                  <span class="channel-value">+1 (973) 868-7792</span>
+                </span>
+              </a>
+
+              <a href="https://www.instagram.com/translegal_solutions/" target="_blank" rel="noopener noreferrer" class="channel-card">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <rect x="2" y="2" width="20" height="20" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                  </svg>
+                </span>
+                <span class="channel-meta">
+                  <span class="channel-label">Instagram</span>
+                  <span class="channel-value">@translegal_solutions</span>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-col">
+            <div class="form-card spotlight-card">
+              <form id="enquiry-form" class="enquiry-form" novalidate>
+                <div class="form-field">
+                  <label for="enquiry-name" class="form-label" data-i18n="form.name">Full Name</label>
+                  <input type="text" id="enquiry-name" class="form-input" placeholder="e.g. Camila Rocha" data-i18n-placeholder="form.namePh" required />
+                  <span class="field-error" id="name-error" data-i18n="form.nameErr">Please enter your name.</span>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-field">
+                    <label for="enquiry-email" class="form-label" data-i18n="form.email">Email Address</label>
+                    <input type="email" id="enquiry-email" class="form-input" placeholder="you@example.com" data-i18n-placeholder="form.emailPh" required />
+                    <span class="field-error" id="email-error" data-i18n="form.emailErr">Please enter a valid email address.</span>
+                  </div>
+                  <div class="form-field">
+                    <label for="enquiry-phone" class="form-label" data-i18n="form.phone">WhatsApp / Phone (Optional)</label>
+                    <input type="tel" id="enquiry-phone" class="form-input" placeholder="+1 (000) 000-0000" />
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="enquiry-service" class="form-label" data-i18n="form.service">Service of Interest</label>
+                  <select id="enquiry-service" class="form-select">
+                    <option value="LLC & EIN">LLC &amp; EIN</option>
+                    <option value="Tax Exit (Saída Fiscal)">Tax Exit (Saída Fiscal)</option>
+                    <option value="Passports, Visas & Renewal">Passports, Visas &amp; Renewal</option>
+                    <option value="Powers of Attorney">Powers of Attorney</option>
+                    <option value="Voter Registration">Voter Registration</option>
+                    <option value="Brazil–USA Advisory">Brazil–USA Advisory</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="enquiry-message" class="form-label" data-i18n="form.message">How can we assist you?</label>
+                  <textarea id="enquiry-message" class="form-textarea" rows="3" placeholder="Briefly describe your situation..." data-i18n-placeholder="form.msgPh"></textarea>
+                </div>
+
+                <button type="submit" class="btn-solid btn-brass form-submit-btn" data-i18n="form.submit">
+                  Send Request (Demo)
+                </button>
+              </form>
+
+              <div id="enquiry-success" class="enquiry-success" style="display: none;">
+                <div class="success-badge">&#10003;</div>
+                <h3 class="success-title text-light" data-i18n="form.okTitle">Request Received (Demo)</h3>
+                <p class="success-desc text-light-muted" data-i18n="form.okDesc">
+                  Thank you for exploring this demo. No personal data was stored or transmitted.
+                </p>
+                <div class="success-summary">
+                  <div class="summary-row">
+                    <span class="summary-key" data-i18n="form.okRef">Demo reference:</span>
+                    <span class="summary-val" id="summary-ref">#TLS-DEMO-2026</span>
+                  </div>
+                  <div class="summary-row">
+                    <span class="summary-key" data-i18n="form.okService">Service:</span>
+                    <span class="summary-val" id="summary-service">LLC &amp; EIN</span>
+                  </div>
+                </div>
+                <button type="button" id="reset-enquiry-btn" class="btn-outline btn-outline-light" data-i18n="form.okReset">
+                  Send Another Request
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
 
       <!-- FOOTER -->
-      <footer class="editorial-footer" role="contentinfo">
+      <footer class="site-footer" role="contentinfo">
         <div class="section-container">
           <div class="footer-grid">
-            
-            <div class="footer-brand-col">
-              <span class="footer-brand-title">Aravalli Retreat</span>
-              <p class="footer-brand-desc text-light-muted">
-                A fictional luxury wilderness lodge set between Ranakpur and Jawai in Rajasthan.
+            <div class="footer-brand">
+              <div class="footer-brand-lockup">
+                <span class="brand-monogram">TL</span>
+                <span class="footer-brand-title">TRANSLegal Solutions</span>
+              </div>
+              <p class="footer-desc text-light-muted" data-i18n="footer.desc">
+                10 years practicing law in Brazil, assisting Brazilians in the USA with cross-border legal and documentary solutions.
               </p>
             </div>
 
-            <div class="footer-contact-col">
-              <span class="footer-col-header">Reservations &amp; Enquiries</span>
-              <p class="footer-contact-line">Sample Phone: +91 00000 00000</p>
-              <p class="footer-contact-line">Sample Email: stay@aravalliretreat-sample.com</p>
-              <p class="footer-contact-line">Pali District, Rajasthan, India</p>
-            </div>
-
-            <div class="footer-nav-col">
-              <span class="footer-col-header">Navigation</span>
-              <ul class="footer-nav-list">
-                <li><a href="#stay" class="footer-link">Stay</a></li>
-                <li><a href="#dining" class="footer-link">Dining</a></li>
-                <li><a href="#experiences" class="footer-link">Experiences</a></li>
-                <li><a href="#gallery" class="footer-link">Gallery</a></li>
-                <li><a href="#location" class="footer-link">Location</a></li>
+            <div class="footer-col">
+              <span class="footer-col-title" data-i18n="footer.services">Services</span>
+              <ul class="footer-links">
+                <li><a href="#services">LLC &amp; EIN</a></li>
+                <li><a href="#services" data-i18n="footer.s2">Tax Exit (Saída Fiscal)</a></li>
+                <li><a href="#services" data-i18n="footer.s3">Passports &amp; Visas</a></li>
+                <li><a href="#services" data-i18n="footer.s4">Powers of Attorney</a></li>
+                <li><a href="#services" data-i18n="footer.s5">Voter Registration</a></li>
               </ul>
             </div>
 
+            <div class="footer-col">
+              <span class="footer-col-title" data-i18n="footer.connect">Connect</span>
+              <ul class="footer-links">
+                <li><a href="https://wa.me/+19738687792" target="_blank" rel="noopener noreferrer">WhatsApp: +1 (973) 868-7792</a></li>
+                <li><a href="https://www.instagram.com/translegal_solutions/" target="_blank" rel="noopener noreferrer">@translegal_solutions</a></li>
+                <li><a href="#contact" data-i18n="footer.formLink">Demo Enquiry Form</a></li>
+              </ul>
+            </div>
           </div>
 
-          <div class="footer-bottom-bar">
-            <p class="copyright-text text-light-muted">
-              &copy; 2026 Aravalli Retreat. Fictional sample demonstration website. No data stored.
+          <div class="footer-bottom">
+            <p class="footer-copy text-light-muted" data-i18n="footer.copy">
+              &copy; 2026 TRANSLegal Solutions &middot; Demo experience only. No data is collected. Not formal legal advice.
             </p>
-            <a href="#hero" class="back-to-top-link" aria-label="Return to top">Back to top &uarr;</a>
+            <a href="#hero" class="back-to-top" aria-label="Back to top" data-i18n="footer.top">Top &uarr;</a>
           </div>
         </div>
       </footer>
     </section>
 
   </main>
+
+  <!-- Subtle Floating WhatsApp Action -->
+  <a
+    href="https://wa.me/+19738687792"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Chat on WhatsApp"
+    title="WhatsApp: +1 (973) 868-7792"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
 
   <script type="module" src="/src/main.js"></script>
 </body>

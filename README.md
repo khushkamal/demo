@@ -1,36 +1,21 @@
-# Aravalli Retreat, Ranakpur–Jawai (Boutique Heritage Resort Demo)
+# TRANSLegal Solutions — Cinematic Demo Website
 
-An authentic, photography-led luxury demo website for a fictional heritage sanctuary located between Ranakpur and Jawai in Rajasthan, India. Designed with the calm, editorial reference aesthetic of **Amanbagh**, **Aman-i-Khás**, **SUJÁN Jawai**, and **The Oberoi Udaivilas** — 100% authentic high-resolution photography, warm alabaster linen tones, and cinematic scroll zoom & parallax motion.
+A cinematic, bilingual (**English / Spanish**) demonstration website built for **TRANSLegal Solutions** (`@translegal_solutions`), focused on assisting Brazilians in the USA with Brazilian and cross-border legal/documentary procedures.
 
-> **DEMO ONLY NOTICE:** This website is an architectural design prototype and demonstration. All hotel names, room rates, guest reflections, and contact numbers are fictional placeholders. No real financial transactions or live bookings take place.
+## Demo Notice
+- This project is strictly a **demo / showcase**.
+- `noindex, nofollow` meta tag is enabled.
+- Enquiry form submissions are simulated locally in the browser; no data is stored or sent.
 
----
+## Highlights
+- Bilingual **EN | ES** language switcher (default English)
+- Cinematic curtain loader, Ken Burns hero, drifting brass particles, subtle film grain, scroll progress bar, spotlight hover cards, and GSAP ScrollTrigger parallax
+- Practice areas: LLC & EIN, Tax Exit (Saída Fiscal), Passports/Visas & Renewal, Powers of Attorney, Voter Registration, and Brazil–USA Advisory
+- Direct WhatsApp (`wa.me/+19738687792`) and Instagram (`@translegal_solutions`) links
 
-## 🏛️ Design & Visual Direction
-
-- **No Low-Poly or Cartoon 3D**: Replaced all artificial low-poly blocks with 100% real high-resolution luxury resort photography (serene palace courtyards at dawn, carved marble, wilderness tents, stepwells, and wild leopards).
-- **Cinematic Photography Parallax & Zoom**: Full-bleed photographs smoothly scale and drift (`scale: 1.1 -> 1.0`) on scroll with **Lenis** smooth scrolling and **GSAP ScrollTrigger**.
-- **Palette**: Warm alabaster ivory (`#FAF7F2`), sandstone linen (`#F3ECE0`), muted terracotta accents (`#9E5A44`), deep charcoal-black typography (`#1C1917`), and dark forest olive contrast sections (`#181C17`).
-- **Typography**: Editorial serif (*Cormorant Garamond* in light 300/400 weights) paired with refined sans (*Plus Jakarta Sans*).
-- **Layout**: Magazine spreads, asymmetric grids, hairline dividers (`1px solid #E5DCCE`), and razor 0px square corners (no pill buttons).
-- **Demo Safety**: `<meta name="robots" content="noindex, nofollow">`, clearly marked sample notes, obvious fictional contacts (`+91 00000 00000`), and a prototype badge.
-
----
-
-## 🚀 Quick Start
-
+## Scripts
 ```bash
-# Install dependencies
 npm install
-
-# Start local development server
 npm run dev
-
-# Build production bundle
 npm run build
-
-# Preview production build
-npm run preview
 ```
-
-Local URL: `http://localhost:3000/`
